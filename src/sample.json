@@ -1,0 +1,22 @@
+{
+  "user": {
+    "id": 123,
+    "name": "Manohar",
+    "address": {
+      "city": "Bangalore",
+      "zip": "560037"
+    }
+  },
+  "items": [
+    { "name": "apple", "qty": 3 },
+    { "name": "banana", "qty": 5 },
+    { "name": "orange", "qty": 2 },
+    { "name": "mango", "qty": 4 },
+    { "name": "grape", "qty": 1 },
+    { "name": "peach", "qty": 6 },
+    { "name": "pear", "qty": 2},
+    { "name": "plum", "qty": 3 }
+  ],
+  "active": true,
+  "score": null
+}
